@@ -10,6 +10,8 @@ Aufzeichnungen sind einzeln löschbar und durch ein Speicherlimit begrenzt. Die 
 
 Datenschutzkontakt [dernikiausd.dev@web.de](mailto:dernikiausd.dev@web.de). Wenn du in der App die E-Mail-Funktion nutzt, öffnet Android eine externe E-Mail-App. Der Versand erfolgt erst dort.
 
+Die GitHub-Links unter „Über RuntimeForensix“ öffnen nach Antippen den externen Browser. Die Verbindung zu GitHub stellt der Browser her.
+
 ## English
 
 RuntimeForensix processes system measurements, process and package information, settings, selected app observations, and local action and alert logs on the device. Recordings stay in the local app database. The app has no INTERNET permission, advertising, telemetry, external analytics, or cloud processing. RuntimeForensix does not read other apps' private contents. Android app backup is disabled.
@@ -19,3 +21,5 @@ Advanced functions require explicit Shizuku authorization. The overlay, recordin
 Recordings can be deleted individually and are bounded by a storage limit. The action and alert logs can be cleared. Android's Clear storage action removes local settings and databases.
 
 Privacy contact [dernikiausd.dev@web.de](mailto:dernikiausd.dev@web.de). If you use the email action in the app, Android opens an external mail app. You control sending from that app.
+
+The GitHub links in About RuntimeForensix open the external browser when tapped. The browser handles the connection to GitHub.

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1i · GitHub Integration
+
+### Deutsch
+
+- „Über RuntimeForensix“ verlinkt auf die Projektseite, Releases und den Issue-Tracker von GitHub.
+- Die Links öffnen nach Antippen den externen Browser. RuntimeForensix arbeitet weiterhin offline.
+
+### English
+
+- About RuntimeForensix links to the GitHub project page, releases, and issue tracker.
+- Tapping a link opens the external browser. RuntimeForensix continues to work offline.
+
 ## 0.1h · Dynamic Focus Dashboard
 
 ### Deutsch

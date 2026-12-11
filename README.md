@@ -16,7 +16,7 @@ RuntimeForensix ist eine kostenlose, proprietäre Android-App für Live-Systemme
 
 ### Installation und Updates
 
-Verwende die permanent signierte APK aus den [GitHub Releases](https://github.com/dernikiausd/RuntimeForensix/releases). RuntimeForensix 0.1h kann die dauerhaft signierte Version 0.1g direkt aktualisieren. Android prüft dafür Paket-ID und Signatur. Eine Deinstallation entfernt lokale App-Daten.
+Verwende die permanent signierte APK aus den [GitHub Releases](https://github.com/dernikiausd/RuntimeForensix/releases). RuntimeForensix 0.1i kann die dauerhaft signierte Version 0.1h direkt aktualisieren. Android prüft dafür Paket-ID und Signatur. Eine Deinstallation entfernt lokale App-Daten.
 
 ## English
 
@@ -32,7 +32,15 @@ RuntimeForensix is a free proprietary Android app for live system monitoring. It
 
 ### Installation and updates
 
-Use the permanently signed APK from [GitHub Releases](https://github.com/dernikiausd/RuntimeForensix/releases). RuntimeForensix 0.1h can update the permanently signed 0.1g in place. Android checks the package ID and signature. Uninstalling clears local app data.
+Use the permanently signed APK from [GitHub Releases](https://github.com/dernikiausd/RuntimeForensix/releases). RuntimeForensix 0.1i can update the permanently signed 0.1h in place. Android checks the package ID and signature. Uninstalling clears local app data.
+
+## GitHub
+
+Unter „Über RuntimeForensix“ führen Links zur Projektseite, zu den Downloads und zum Issue-Tracker. Android öffnet den externen Browser erst beim Antippen.
+
+About RuntimeForensix links to the project, downloads, and issue tracker. Android opens the external browser when you tap a link.
+
+[<img src="screenshots/02-github-de-petrol-turquoise.png" alt="GitHub unter Über RuntimeForensix / About RuntimeForensix" width="230">](screenshots/02-github-de-petrol-turquoise.png)
 
 ## Screenshots
 

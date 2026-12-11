@@ -15,6 +15,8 @@ Die Liste enthält alle aufgelösten Module der Android-Release-Laufzeitkonfigur
 - JSpecify 1.0.0 · The JSpecify Authors. [JSpecify license](licenses/JSpecify-LICENSE.txt).
 - Shizuku API 13.1.5 · Copyright (c) 2021 RikkaW. [Full MIT license](licenses/Shizuku-API-MIT.txt). The separate Shizuku manager is installed by the user.
 
+- GitHub mark, Primer Octicons · MIT ([Octicons-MIT.txt](licenses/Octicons-MIT.txt)) · https://github.com/primer/octicons/tree/3f36397ea8dc694ec2e5f10440a8a1baa19acaa7
+
 These third-party terms remain in effect. RuntimeForensix's proprietary freeware terms apply to the RuntimeForensix-owned application and assets. Die Freeware-Lizenz von RuntimeForensix lässt die Bedingungen der Drittanbieter unberührt.
 
 ## Resolved runtime graph / Aufgelöster Laufzeitgraph

@@ -1,5 +1,19 @@
 # RuntimeForensix · Screenshots
 
+## 0.1i · GitHub Integration
+
+[<img src="01-github-en-amoled-blue.png" width="230" alt="GitHub-Bereich / GitHub section">](01-github-en-amoled-blue.png)
+
+[<img src="02-github-de-petrol-turquoise.png" width="230" alt="GitHub-Bereich / GitHub section">](02-github-de-petrol-turquoise.png)
+
+[<img src="03-github-de-font-200.png" width="230" alt="GitHub-Bereich / GitHub section">](03-github-de-font-200.png)
+
+[<img src="accent-gelb.png" width="230" alt="GitHub-Bereich / GitHub section">](accent-gelb.png)
+
+[<img src="accent-grasgruen.png" width="230" alt="GitHub-Bereich / GitHub section">](accent-grasgruen.png)
+
+[<img src="accent-rot.png" width="230" alt="GitHub-Bereich / GitHub section">](accent-rot.png)
+
 ## 0.1h · Dynamic Focus Dashboard
 
 Android 14 · Emulator · Build 14
