@@ -1,37 +1,33 @@
-# SysPulse 0.1f · Screenshots
+# RuntimeForensix 0.1g · Screenshots
 
-[Zur Projektübersicht / Back to project overview](../README.md)
+Alle Aufnahmen zeigen die permanent signierte, noch unveröffentlichte 0.1g (Build 13) auf einem isolierten Android-14-Emulator. Die Dashboard-Vorschau im Assistenten kennzeichnet ihre Beispielwerte. Systemmesswerte stammen aus dem Testgast und seinen virtuellen Geräten. Das Update-Angebot und die übernommenen Einstellungen wurden bei einem direkten Update aufgenommen.
 
-Alle Aufnahmen zeigen die veröffentlichte, permanent signierte SysPulse-Version 0.1f (Build 11) in einem isolierten Android-14-Emulator. Die Panels verwenden tatsächliche Messwerte dieses Testgasts. Der bezeichnete Test-Temperatursensor sowie Akku- und Taktwerte stammen aus der virtuellen Emulator-Hardware. Für das Tablet-Layout wurden Auflösung und Dichte des Emulator-Displays angepasst. Die Prozess- und Overlay-Aufnahmen verwenden eine eigens vorgesehene QA-App. Der App-Stopp und der Expertenmodus sind anhand ihrer Bestätigungsdialoge gezeigt. Die Aufzeichnung wurde für die Demonstration nach einer kurzen Beobachtungszeit beendet. Das Warnprotokoll entstand aus realen Gastmesswerten mit einer absichtlich niedrigen Testschwelle. Die Galerie zeigt Petrol Dark und AMOLED mit Türkis sowie weiteren Akzentfarben.
+All captures show the permanently signed, unpublished 0.1g (build 13) on an isolated Android 14 emulator. The setup preview labels its example readings. System measurements come from the guest and its virtual hardware. The test temperature sensor and battery and clock values are emulator data. The update offer and preserved preferences were captured during an in-place update.
 
-All screenshots show the published, permanently signed SysPulse 0.1f (build 11) in an isolated Android 14 emulator. Panels use readings from that test guest. The named test temperature sensor, battery values, and clock readings come from the emulator’s virtual hardware. The emulator display resolution and density were adjusted for the tablet layout. The process and overlay captures use a dedicated QA app. Stop and expert mode are shown at their confirmation dialogs. The recording was ended after a short observation period for demonstration. The alert log uses actual guest readings and a deliberately low test threshold. The gallery shows Petrol Dark and AMOLED with turquoise and other accent colors.
-
-## Dashboard und Messwerte / Dashboard and measurements
-
-| Übersicht / Dashboard | Dynamic Tile Exchange | CPU pro Kern / Per-core CPU |
+| Willkommen / Welcome | Sprache / Language | Design und Akzent / Theme and accent |
 |:---:|:---:|:---:|
-| [<img src="dashboard-de.png" width="230" alt="Übersicht / Dashboard">](dashboard-de.png) | [<img src="tile-exchange-en.png" width="230" alt="Dynamic Tile Exchange">](tile-exchange-en.png) | [<img src="cpu-core-detail-en.png" width="230" alt="CPU pro Kern / Per-core CPU">](cpu-core-detail-en.png) |
-| **Live-Frequenzen / Live frequencies** | **RAM / Memory** | **Swap und ZRAM / Swap and ZRAM** |
-| [<img src="cpu-core-frequencies-en.png" width="230" alt="Live-Frequenzen / Live frequencies">](cpu-core-frequencies-en.png) | [<img src="memory-details-en.png" width="230" alt="RAM / Memory">](memory-details-en.png) | [<img src="swap-zram-en.png" width="230" alt="Swap und ZRAM / Swap and ZRAM">](swap-zram-en.png) |
-| **Akku / Battery** | **Thermik / Thermals** | **Tablet-Layout / Tablet layout** |
-| [<img src="battery-details-en.png" width="230" alt="Akku / Battery">](battery-details-en.png) | [<img src="thermal-monitor-en.png" width="230" alt="Thermik / Thermals">](thermal-monitor-en.png) | [<img src="tablet-dashboard-en.png" width="230" alt="Tablet-Layout / Tablet layout">](tablet-dashboard-en.png) |
+| [<img src="01-welcome.png" width="230" alt="Willkommen / Welcome">](01-welcome.png) | [<img src="02-language.png" width="230" alt="Sprache / Language">](02-language.png) | [<img src="03-design.png" width="230" alt="Design und Akzent / Theme and accent">](03-design.png) |
 
-## Prozesse und Kontrolle / Processes and controls
-
-| Einzelprozesse / Individual processes | App-Details / App controls | Stopp-Bestätigung / Stop confirmation |
+| Shizuku | Floating Monitor | Benachrichtigungen / Notifications |
 |:---:|:---:|:---:|
-| [<img src="process-analysis-en.png" width="230" alt="Einzelprozesse / Individual processes">](process-analysis-en.png) | [<img src="app-controls-en.png" width="230" alt="App-Details / App controls">](app-controls-en.png) | [<img src="stop-confirmation-en.png" width="230" alt="Stopp-Bestätigung / Stop confirmation">](stop-confirmation-en.png) |
-| **Expertenmodus / Expert mode** | **Über SysPulse / About SysPulse** | **Offline-Lizenzen / Offline licenses** |
-| [<img src="expert-mode-en.png" width="230" alt="Expertenmodus / Expert mode">](expert-mode-en.png) | [<img src="about-en.png" width="230" alt="Über SysPulse / About SysPulse">](about-en.png) | [<img src="licenses-en.png" width="230" alt="Offline-Lizenzen / Offline licenses">](licenses-en.png) |
+| [<img src="04-shizuku.png" width="230" alt="Shizuku">](04-shizuku.png) | [<img src="05-overlay.png" width="230" alt="Floating Monitor">](05-overlay.png) | [<img src="06-notifications.png" width="230" alt="Benachrichtigungen / Notifications">](06-notifications.png) |
 
-## Floating Monitor
-
-| Minimal | Kompakt / Compact | Erweitert / Expanded |
+| Abschluss / Summary | Dashboard | Über / About |
 |:---:|:---:|:---:|
-| [<img src="overlay-minimal-en.png" width="230" alt="Minimal">](overlay-minimal-en.png) | [<img src="overlay-compact-en.png" width="230" alt="Kompakt / Compact">](overlay-compact-en.png) | [<img src="overlay-expanded-en.png" width="230" alt="Erweitert / Expanded">](overlay-expanded-en.png) |
+| [<img src="07-summary.png" width="230" alt="Abschluss / Summary">](07-summary.png) | [<img src="08-dashboard.png" width="230" alt="Dashboard">](08-dashboard.png) | [<img src="09-about.png" width="230" alt="Über / About">](09-about.png) |
 
-## Aufzeichnungen und Warnungen / Recordings and alerts
+| Offline-Lizenzen / Offline licenses | Lizenzhinweise / License notices | Diagnostik / Diagnostics |
+|:---:|:---:|:---:|
+| [<img src="10-licenses.png" width="230" alt="Offline-Lizenzen / Offline licenses">](10-licenses.png) | [<img src="11-license-notices.png" width="230" alt="Lizenzhinweise / License notices">](11-license-notices.png) | [<img src="12-diagnostics.png" width="230" alt="Diagnostik / Diagnostics">](12-diagnostics.png) |
 
-| Gespeicherte Messreihe / Saved recording | Ressourcenwarnung / Resource alert |
-|:---:|:---:|
-| [<img src="recording-chart-en.png" width="230" alt="Gespeicherte Messreihe / Saved recording">](recording-chart-en.png) | [<img src="resource-alerts-en.png" width="230" alt="Ressourcenwarnung / Resource alert">](resource-alerts-en.png) |
+| CPU-Frequenzen / CPU frequencies | Kacheltausch / Dynamic Tile Exchange | Arbeitsspeicher / Memory |
+|:---:|:---:|:---:|
+| [<img src="13-frequencies.png" width="230" alt="CPU-Frequenzen / CPU frequencies">](13-frequencies.png) | [<img src="14-tile-exchange.png" width="230" alt="Kacheltausch / Dynamic Tile Exchange">](14-tile-exchange.png) | [<img src="15-memory.png" width="230" alt="Arbeitsspeicher / Memory">](15-memory.png) |
+
+| Akku / Battery | Thermik / Thermals | Floating Monitor |
+|:---:|:---:|:---:|
+| [<img src="16-battery.png" width="230" alt="Akku / Battery">](16-battery.png) | [<img src="17-thermal.png" width="230" alt="Thermik / Thermals">](17-thermal.png) | [<img src="18-overlay.png" width="230" alt="Floating Monitor">](18-overlay.png) |
+
+| Android-Benachrichtigung / Android notification | Update-Angebot / Update offer | Übernommene Einstellungen / Preserved preferences |
+|:---:|:---:|:---:|
+| [<img src="19-notification.png" width="230" alt="Android-Benachrichtigung / Android notification">](19-notification.png) | [<img src="update-offer.png" width="230" alt="Update-Angebot / Update offer">](update-offer.png) | [<img src="update-restored-state.png" width="230" alt="Übernommene Einstellungen / Preserved preferences">](update-restored-state.png) |

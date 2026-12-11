@@ -1,4 +1,4 @@
-# Third-party notices · SysPulse 0.1f
+# Third-party notices · RuntimeForensix
 
 The inventory lists each resolved module in the Android release runtime configuration, including metadata aliases and version platforms. “Archive” indicates an AAR or JAR resolved for the Android variant. R8 can remove unused classes. Compiler plugins, build tools and test libraries are outside this inventory and do not ship as app code.
 
@@ -15,7 +15,7 @@ Die Liste enthält alle aufgelösten Module der Android-Release-Laufzeitkonfigur
 - JSpecify 1.0.0 · The JSpecify Authors. [JSpecify license](licenses/JSpecify-LICENSE.txt).
 - Shizuku API 13.1.5 · Copyright (c) 2021 RikkaW. [Full MIT license](licenses/Shizuku-API-MIT.txt). The separate Shizuku manager is installed by the user.
 
-These third-party terms remain in effect. SysPulse's proprietary freeware terms apply to the SysPulse-owned application and assets. Die Freeware-Lizenz von SysPulse lässt die Bedingungen der Drittanbieter unberührt.
+These third-party terms remain in effect. RuntimeForensix's proprietary freeware terms apply to the RuntimeForensix-owned application and assets. Die Freeware-Lizenz von RuntimeForensix lässt die Bedingungen der Drittanbieter unberührt.
 
 ## Resolved runtime graph / Aufgelöster Laufzeitgraph
 
