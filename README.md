@@ -34,11 +34,19 @@ Use the permanently signed APK from [GitHub Releases](https://github.com/derniki
 
 ## Screenshots
 
-Aufnahmen aus einem isolierten Android-Emulator. Screenshots from an isolated Android emulator. [Aufnahmebedingungen / Capture notes](screenshots/README.md)
+Aufgenommen mit der veröffentlichten SysPulse-APK 0.1f (Build 11) auf einem isolierten Android-14-Emulator. Die Messwerte stammen aus dem Testgast.
 
-| Dashboard · DE | About SysPulse · EN | Floating Monitor · EN |
+Captured from the published SysPulse 0.1f APK (build 11) on an isolated Android 14 emulator. Readings come from the test guest.
+
+| Übersicht / Dashboard | Dynamic Tile Exchange | CPU-Kerne / CPU cores |
 |:---:|:---:|:---:|
-| [<img src="screenshots/dashboard-de.png" width="230" alt="Live-Dashboard Deutsch">](screenshots/dashboard-de.png) | [<img src="screenshots/about-en.png" width="230" alt="About SysPulse English">](screenshots/about-en.png) | [<img src="screenshots/floating-monitor-en.png" width="230" alt="Floating monitor over the QA app">](screenshots/floating-monitor-en.png) |
+| [<img src="screenshots/dashboard-de.png" width="225" alt="Übersicht / Dashboard">](screenshots/dashboard-de.png) | [<img src="screenshots/tile-exchange-en.png" width="225" alt="Dynamic Tile Exchange">](screenshots/tile-exchange-en.png) | [<img src="screenshots/cpu-core-detail-en.png" width="225" alt="CPU-Kerne / CPU cores">](screenshots/cpu-core-detail-en.png) |
+| **App-Kontrolle / App controls** | **Erweiterter Monitor / Expanded overlay** | **Akku / Battery** |
+| [<img src="screenshots/app-controls-en.png" width="225" alt="App-Kontrolle / App controls">](screenshots/app-controls-en.png) | [<img src="screenshots/overlay-expanded-en.png" width="225" alt="Erweiterter Monitor / Expanded overlay">](screenshots/overlay-expanded-en.png) | [<img src="screenshots/battery-details-en.png" width="225" alt="Akku / Battery">](screenshots/battery-details-en.png) |
+| **Aufzeichnung / Recording** | **Ressourcenwarnung / Resource alert** | **Tablet-Layout / Tablet layout** |
+| [<img src="screenshots/recording-chart-en.png" width="225" alt="Aufzeichnung / Recording">](screenshots/recording-chart-en.png) | [<img src="screenshots/resource-alerts-en.png" width="225" alt="Ressourcenwarnung / Resource alert">](screenshots/resource-alerts-en.png) | [<img src="screenshots/tablet-dashboard-en.png" width="225" alt="Tablet-Layout / Tablet layout">](screenshots/tablet-dashboard-en.png) |
+
+[Vollständige Galerie und Aufnahmebedingungen / Full gallery and capture notes](screenshots/README.md)
 
 [Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Freeware license](LICENSE)
 
