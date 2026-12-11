@@ -1,8 +1,8 @@
 # RuntimeForensix 0.1g · Screenshots
 
-Alle Aufnahmen zeigen die permanent signierte, noch unveröffentlichte 0.1g (Build 13) auf einem isolierten Android-14-Emulator. Die Dashboard-Vorschau im Assistenten kennzeichnet ihre Beispielwerte. Systemmesswerte stammen aus dem Testgast und seinen virtuellen Geräten. Das Update-Angebot und die übernommenen Einstellungen wurden bei einem direkten Update aufgenommen.
+Alle Aufnahmen zeigen die permanent signierte 0.1g (Build 13) auf einem isolierten Android-14-Emulator. Die Dashboard-Vorschau im Assistenten kennzeichnet ihre Beispielwerte. Systemmesswerte stammen aus dem Testgast und seinen virtuellen Geräten. Das Update-Angebot und die übernommenen Einstellungen wurden bei einem direkten Update aufgenommen.
 
-All captures show the permanently signed, unpublished 0.1g (build 13) on an isolated Android 14 emulator. The setup preview labels its example readings. System measurements come from the guest and its virtual hardware. The test temperature sensor and battery and clock values are emulator data. The update offer and preserved preferences were captured during an in-place update.
+All captures show the permanently signed 0.1g (build 13) on an isolated Android 14 emulator. The setup preview labels its example readings. System measurements come from the guest and its virtual hardware. The test temperature sensor and battery and clock values are emulator data. The update offer and preserved preferences were captured during an in-place update.
 
 | Willkommen / Welcome | Sprache / Language | Design und Akzent / Theme and accent |
 |:---:|:---:|:---:|

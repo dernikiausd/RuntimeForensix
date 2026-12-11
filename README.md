@@ -16,7 +16,7 @@ RuntimeForensix ist eine kostenlose, proprietäre Android-App für Live-Systemme
 
 ### Installation und Updates
 
-Verwende die permanent signierte APK aus den [GitHub Releases](https://github.com/dernikiausd/RuntimeForensix/releases). Der letzte veröffentlichte Build ist SysPulse 0.1f. RuntimeForensix 0.1g wird als kompatibles Update vorbereitet und ist noch nicht veröffentlicht. Android prüft dafür Paket-ID und Signatur. Eine Deinstallation entfernt lokale App-Daten.
+Verwende die permanent signierte APK aus den [GitHub Releases](https://github.com/dernikiausd/RuntimeForensix/releases). RuntimeForensix 0.1g ist als Vorabversion verfügbar und kann die dauerhaft signierte SysPulse-Version 0.1f direkt aktualisieren. Android prüft dafür Paket-ID und Signatur. Eine Deinstallation entfernt lokale App-Daten.
 
 ## English
 
@@ -32,13 +32,13 @@ RuntimeForensix is a free proprietary Android app for live system monitoring. It
 
 ### Installation and updates
 
-Use the permanently signed APK from [GitHub Releases](https://github.com/dernikiausd/RuntimeForensix/releases). The latest published build is SysPulse 0.1f. RuntimeForensix 0.1g is being prepared as a compatible update and is not published yet. Android checks the package ID and signature. Uninstalling clears local app data.
+Use the permanently signed APK from [GitHub Releases](https://github.com/dernikiausd/RuntimeForensix/releases). RuntimeForensix 0.1g is available as a pre-release and can update the permanently signed SysPulse 0.1f in place. Android checks the package ID and signature. Uninstalling clears local app data.
 
 ## Screenshots
 
-Alle Aufnahmen zeigen die permanent signierte, noch unveröffentlichte 0.1g (Build 13) auf einem isolierten Android-14-Emulator. Die Dashboard-Vorschau im Assistenten kennzeichnet ihre Beispielwerte. Systemmesswerte stammen aus dem Testgast und seinen virtuellen Geräten. Das Update-Angebot und die übernommenen Einstellungen wurden bei einem direkten Update aufgenommen.
+Alle Aufnahmen zeigen die permanent signierte 0.1g (Build 13) auf einem isolierten Android-14-Emulator. Die Dashboard-Vorschau im Assistenten kennzeichnet ihre Beispielwerte. Systemmesswerte stammen aus dem Testgast und seinen virtuellen Geräten. Das Update-Angebot und die übernommenen Einstellungen wurden bei einem direkten Update aufgenommen.
 
-All captures show the permanently signed, unpublished 0.1g (build 13) on an isolated Android 14 emulator. The setup preview labels its example readings. System measurements come from the guest and its virtual hardware. The test temperature sensor and battery and clock values are emulator data. The update offer and preserved preferences were captured during an in-place update.
+All captures show the permanently signed 0.1g (build 13) on an isolated Android 14 emulator. The setup preview labels its example readings. System measurements come from the guest and its virtual hardware. The test temperature sensor and battery and clock values are emulator data. The update offer and preserved preferences were captured during an in-place update.
 
 | Dashboard | Design und Akzent / Theme and accent | Shizuku |
 |:---:|:---:|:---:|

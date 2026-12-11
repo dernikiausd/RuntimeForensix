@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1g · RuntimeForensix · In Vorbereitung / In preparation
+## 0.1g · RuntimeForensix · Vorabversion / Pre-release
 
 - SysPulse wird zu RuntimeForensix. Paket-ID, Signatur und lokale Daten bleiben updatekompatibel. Der siebenstufige Einrichtungsassistent ergänzt die App.
 - SysPulse becomes RuntimeForensix. The package ID, signing certificate, and local data remain compatible. This build adds the seven-step setup wizard.
