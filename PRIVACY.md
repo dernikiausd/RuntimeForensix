@@ -8,7 +8,7 @@ Shizuku erfordert eine ausdrückliche Freigabe für erweiterte Funktionen. Overl
 
 Aufzeichnungen sind einzeln löschbar und durch ein Speicherlimit begrenzt. Die App ermöglicht das Leeren der Aktions- und Warnprotokolle. „App-Daten löschen“ in Android entfernt die lokalen App-Daten einschließlich Einstellungen und Datenbank.
 
-Datenschutzkontakt [dernikiausd.dev@web.de](mailto:dernikiausd.dev@web.de). Wenn du in der App die E-Mail-Funktion nutzt, öffnet Android eine externe E-Mail-App. Der Versand erfolgt erst dort.
+Datenschutzkontakt [dernikiausd@web.de](mailto:dernikiausd@web.de). Wenn du in der App die E-Mail-Funktion nutzt, öffnet Android eine externe E-Mail-App. Der Versand erfolgt erst dort.
 
 Die GitHub-Links unter „Über RuntimeForensix“ öffnen nach Antippen den externen Browser. Die Verbindung zu GitHub stellt der Browser her.
 
@@ -20,6 +20,6 @@ Advanced functions require explicit Shizuku authorization. The overlay, recordin
 
 Recordings can be deleted individually and are bounded by a storage limit. The action and alert logs can be cleared. Android's Clear storage action removes local settings and databases.
 
-Privacy contact [dernikiausd.dev@web.de](mailto:dernikiausd.dev@web.de). If you use the email action in the app, Android opens an external mail app. You control sending from that app.
+Privacy contact [dernikiausd@web.de](mailto:dernikiausd@web.de). If you use the email action in the app, Android opens an external mail app. You control sending from that app.
 
 The GitHub links in About RuntimeForensix open the external browser when tapped. The browser handles the connection to GitHub.

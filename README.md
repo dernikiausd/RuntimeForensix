@@ -78,4 +78,4 @@ Captures from 0.1g (build 13). These features are still available.
 
 [Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [Datenschutz / Privacy](PRIVACY.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Freeware license](LICENSE)
 
-Entwickler und Support / Developer and support **dernikiausd** · [dernikiausd.dev@web.de](mailto:dernikiausd.dev@web.de)
+Entwickler und Support / Developer and support **dernikiausd** · [dernikiausd@web.de](mailto:dernikiausd@web.de)
