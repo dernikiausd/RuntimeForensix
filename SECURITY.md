@@ -2,8 +2,8 @@
 
 ## English
 
-Use GitHub's private vulnerability reporting for RuntimeForensix when enabled. Please include the RuntimeForensix, Android and Shizuku versions and the observed behavior. Redact package names and local identifiers that are unrelated to the report. Keep exploit details, logs containing private data, and credentials out of public issues. This pre-release has best-effort support.
+Report security issues privately to [dernikiausd.dev@web.de](mailto:dernikiausd.dev@web.de) or use GitHub’s private vulnerability reporting when available. Include the app, Android, and Shizuku versions and the observed behavior. Redact unrelated package names and local identifiers. Keep credentials, private logs, and vulnerability details out of public issues.
 
 ## Deutsch
 
-Melde Sicherheitsprobleme über GitHubs private Schwachstellenmeldung für RuntimeForensix, sobald sie aktiviert ist. Nenne RuntimeForensix-, Android- und Shizuku-Version und beschreibe die Beobachtung. Entferne nicht relevante Paketnamen und lokale Kennungen. Veröffentliche keine Ausnutzungsdetails, privaten Protokolle oder Zugangsdaten in Issues. Für diese Vorabversion gibt es Support nach Verfügbarkeit.
+Melde Sicherheitsprobleme vertraulich an [dernikiausd.dev@web.de](mailto:dernikiausd.dev@web.de) oder über GitHubs private Schwachstellenmeldung, sofern verfügbar. Nenne App-, Android- und Shizuku-Version und beschreibe die Beobachtung. Entferne nicht relevante Paketnamen und lokale Kennungen. Zugangsdaten, private Protokolle und Details zu Schwachstellen gehören in die vertrauliche Meldung.

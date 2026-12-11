@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1h · Dynamic Focus Dashboard
+
+### Deutsch
+
+- RAM, Swap/ZRAM, Akku und Thermik bleiben fest angeordnet. Tippen zeigt die zugehörigen Live-Messwerte oben. Erneutes Tippen oder × führt zur CPU zurück.
+- Die große Ansicht passt ihre Höhe an den Inhalt an. Die Details und die separat wischbaren Kachelseiten bleiben erreichbar.
+- Gespeicherte alte Kachelreihenfolgen entfallen beim Update. Eine zuvor eingestellte Standard-Großansicht bleibt erhalten.
+- Der offizielle Entwicklerkontakt lässt sich unter „Über RuntimeForensix“ kopieren oder in einer E-Mail-App öffnen.
+
+### English
+
+- RAM, swap/ZRAM, battery, and thermals stay in fixed positions. Tap a tile to focus its live readings. Tap it again or select × to return to CPU.
+- The large view adapts to its content. Details and independently swipeable tile pages remain available.
+- The update retires saved tile layouts and preserves the configured default large view.
+- About RuntimeForensix lets you copy the official developer email address or open it in a mail app.
+
 ## 0.1g · RuntimeForensix · Vorabversion / Pre-release
 
 - SysPulse wird zu RuntimeForensix. Paket-ID, Signatur und lokale Daten bleiben updatekompatibel. Der siebenstufige Einrichtungsassistent ergänzt die App.

@@ -8,6 +8,8 @@ Shizuku erfordert eine ausdrückliche Freigabe für erweiterte Funktionen. Overl
 
 Aufzeichnungen sind einzeln löschbar und durch ein Speicherlimit begrenzt. Die App ermöglicht das Leeren der Aktions- und Warnprotokolle. „App-Daten löschen“ in Android entfernt die lokalen App-Daten einschließlich Einstellungen und Datenbank.
 
+Datenschutzkontakt [dernikiausd.dev@web.de](mailto:dernikiausd.dev@web.de). Wenn du in der App die E-Mail-Funktion nutzt, öffnet Android eine externe E-Mail-App. Der Versand erfolgt erst dort.
+
 ## English
 
 RuntimeForensix processes system measurements, process and package information, settings, selected app observations, and local action and alert logs on the device. Recordings stay in the local app database. The app has no INTERNET permission, advertising, telemetry, external analytics, or cloud processing. RuntimeForensix does not read other apps' private contents. Android app backup is disabled.
@@ -15,3 +17,5 @@ RuntimeForensix processes system measurements, process and package information, 
 Advanced functions require explicit Shizuku authorization. The overlay, recordings, and background alerts are opt-in and can be controlled from the app or notification. Stopping or restarting an app requires an individual user action. RuntimeForensix never stops processes automatically. Root is unnecessary.
 
 Recordings can be deleted individually and are bounded by a storage limit. The action and alert logs can be cleared. Android's Clear storage action removes local settings and databases.
+
+Privacy contact [dernikiausd.dev@web.de](mailto:dernikiausd.dev@web.de). If you use the email action in the app, Android opens an external mail app. You control sending from that app.
